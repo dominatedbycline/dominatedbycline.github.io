@@ -1,98 +1,33 @@
 ---
 title: "Projects"
-description: "Production tools built with unconventional AI tech"
+description: "Five applied AI projects, each with code, tests and honest limits."
 ---
 
-Welcome to the project showcase. These are production-ready systems built with AI as a creative collaborator—not prototypes, not experiments, but tools designed to ship and scale.
+Small tools that turn operational knowledge into answers people can trust. Every project has a repository, tests, and a list of what it does not do yet. Public demos use invented data.
 
-## 🎭 Murder Mystery Games
+The full write-ups, with live demos, are in the [portfolio](/portfolio/).
 
-### Artefactum: AI-Powered Mystery Generator
+## Applied AI
 
-**Automated system for generating complete murder mystery games in 3 hours**
+### Apolo: a decision guide for customer-care agents
+One question at a time, from a customer case to the right action, with the source shown. A pilot, in testing, not approved for general use. [Code](https://github.com/marialu1/apolo) · [Demo](https://marialu1.github.io/apolo/demo/)
 
-Production-ready pipeline that generates 12-player murder mystery dinner parties from scratch. Built with unconventional tools: Groq (0.3s inference), DSPy (structured LLM programs), Typst (2s PDF compilation), custom ontologies, and graph-based validation.
+### Promo Checker: why didn't this code apply?
+Rules live in one JSON sheet. Python checks them, and one pure function explains the reason. [Code](https://github.com/marialu1/promo-checker-demo) · [Demo](https://marialu1.github.io/promo-checker-demo/)
 
-**What it generates:**
-- 12 character dossiers (professional PDFs)
-- 14 clues + 36 objectives + 44 physical props
-- 132 validated character relationships
-- Interactive web dashboard with 3D network graphs
-- Complete GM materials + deployment package
+### Reader: a read-only side panel
+It reads a fixed list of fields from a case page and nothing else, and clears itself when idle. [Code](https://github.com/marialu1/reader-demo) · [Demo](https://marialu1.github.io/reader-demo/)
 
-**Status:** Production-ready, commercially viable
-**Tools:** DSPy, Groq, Typst, Vis.js, Pydantic, Python
-**Innovation:** Multi-stage generation pipeline with graph validation
+### EventFlow: an assistant that proposes, a planner who approves
+An event-planning prototype where the model's output must fit a typed schema before anything is saved. [Read more](/projects/eventflow/) · [Code](https://github.com/marialu1/eventflow)
 
-[Read about the generator →](/projects/mystery-game-generator/)
+### Artefactum: designing murder-mystery games with an LLM
+A method and toolkit: a person writes the skeleton, the model adds depth, and gates check each stage. [Read more](/projects/mystery-game-generator/) · [Code](https://github.com/marialu1/artefactum)
 
----
+## Games
 
-### The Red Corner: Moscow 1956
+The first games I made with these tools: [Artifactum Mystery Crimes](/projects/artifactum/).
 
-**12-player murder mystery set in 1956 Soviet underground**
+## About this site
 
-First production game from the Artefactum generator. 1956 Moscow, Russian mafia, illegal jazz club. Alice Volkov collapses with a silver needle in her neck. One of twelve guests is the murderer.
-
-**Deliverables:**
-- 12 character dossiers (30+ pages each)
-- Interactive relationship dashboard (132 connections)
-- 480-line GM running script
-- Physical props guide (44 items)
-- Digital voting system + paper backup
-- Complete venue setup guide
-
-**Status:** 100% production-ready, event TBD
-**Live Demo:** [Interactive Dashboard](https://heartfelt-longma-0f56cb.netlify.app/dashboard.html)
-
-[Explore The Red Corner →](/projects/red-corner-1956/)
-
----
-
-## 💼 Event Planning
-
-### EventFlow: AI-Powered Event Management Platform
-
-**Full-stack event planning platform built in 2 weeks**
-
-A production-ready SaaS platform for chaotic planners who have creative vision but scattered execution. Built to solve my own organizational chaos while planning elaborate events.
-
-**What makes it different:**
-- **Caroline AI:** 47 type-safe tools, 87.5% accuracy extracting structured data from messy meeting notes
-- **Type-safe from LLM → Database:** Pydantic schemas + JSON mode = Caroline can't corrupt data even if she hallucinates
-- **Review workflow:** Planner approves before database commit (AI suggests, human confirms)
-- **Built for chaos:** Works with interrupted, conflicting, multi-language notes
-
-**Features:**
-- AI-powered meeting extraction
-- Vendor marketplace + analytics
-- Guest RSVP system + task templates
-- Real-time collaboration
-- Mobile-optimized interface
-
-**Status:** Feature-complete, production-ready
-**Tech Stack:** FastAPI, Bootstrap 5, SQLite/PostgreSQL, Pydantic
-**Using it for:** An actual wedding (survival mode = best motivator)
-
-[Read the full EventFlow story →](/projects/eventflow/)
-
----
-
-## Learning
-
-### Building This Site
-
-**From "I Don't Understand Shit" to Actually Shipping It**
-
-Meta-documentation of building this very site you're reading. A journey from Squarespace frustration to Hugo mastery, documenting every confused moment, broken build, and eventual breakthrough. Proof that you can learn web development even when you start with zero idea what you're doing.
-
-**The Reality:** I tried Squarespace first, got frustrated with the limitations, discovered Hugo, and learned static site generation through AI-assisted trial and error. This site is the result—and the documentation of how it got built is now part of the portfolio itself.
-
-**Status:** Live and continuously evolving  
-**Tags:** #hugo #web-development #learning #static-sites #github-pages
-
-[Read the full journey →](/projects/building-this-site/)
-
----
-
-More projects coming soon. Things are about to get weird.
+[How this site was built](/projects/building-this-site/).
