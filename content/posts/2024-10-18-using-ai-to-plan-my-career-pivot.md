@@ -66,8 +66,6 @@ I asked for:
 
 **The result:** A 15,000-word strategic research report that I would have paid thousands for from a career consultant.
 
-[Read the full report →](/projects/job-search/report/)
-
 ---
 
 ## What I Learned
@@ -340,8 +338,6 @@ This post is the personal narrative. The full strategic report includes:
 - Portfolio optimization frameworks
 - Application strategies
 - 90-day action plan with weekly tasks
-
-[Read the complete strategic research →](/projects/job-search/report/)
 
 ---
 
