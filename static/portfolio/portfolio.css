@@ -81,3 +81,4 @@ footer a{color:var(--g);text-underline-offset:4px}
 .lead{margin-top:30px;font-size:19px;max-width:700px;color:#c8d5cb;font-family:ui-monospace,Menlo,monospace}
 .hero canvas#rain{opacity:.45}
 .row .t{min-width:0}.row .t b.ct{display:block}.row .t b canvas{display:block}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
