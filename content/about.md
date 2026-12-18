@@ -1,19 +1,21 @@
 ---
 title: "About"
-description: "Maria Luís Martins: applied AI and customer operations. Small, tested tools that turn operational knowledge into answers people can trust."
+description: "Maria Luís Martins: operations, improvement and applied AI. Small, tested tools that turn operational knowledge into answers people can trust."
 date: 2026-12-18
 draft: false
 ---
 
 I'm Maria Luís Martins. I build small tools that turn messy operational knowledge into answers people can trust. AI-assisted, tested, source shown.
 
-I'm looking for applied AI, AI operations and AI enablement roles in Switzerland. My work sits between customer service, improvement, technology and security.
+I'm looking for operations, improvement and applied AI roles in Switzerland, working with teams such as onboarding, people and operations, to make the work easier for the people who do it.
 
 ## What I do
 
-I work in customer care for a luxury fashion retailer, across chat, voice and email in the English market. I see the repeated pain first-hand: long policy articles, rules spread over several places, the same questions asked again and again.
+I currently work in customer care for a luxury fashion retailer, across chat, voice and email in the English market. That is where I saw the repeated pain first-hand: long policy articles, rules spread over several places, the same questions asked again and again.
 
-So I turn those problems into small tools. A decision guide that asks one question at a time. A checker that explains why a code did not apply. A side panel that reads only a fixed list of fields. Each one shows where its answer comes from and leaves the decision to a person.
+I turned those problems into small tools, and the same method fits any team that runs on documents, rules and handovers, such as onboarding, people and operations.
+
+The tools: A decision guide that asks one question at a time. A checker that explains why a code did not apply. A side panel that reads only a fixed list of fields. Each one shows where its answer comes from and leaves the decision to a person.
 
 I use Claude Code to write much of the code. I decide what the tool must do, review it, test it and own the result.
 
@@ -25,7 +27,7 @@ The projects are in the [portfolio](/portfolio/). Each one has a repository, tes
 - **Promo Checker**: why a welcome code did not apply to an order.
 - **Reader**: a read-only side panel with an allow-list of fields.
 - **EventFlow**: an event-planning prototype where an AI assistant proposes and the planner approves.
-- **Artefactum**: a method and toolkit for designing murder-mystery games with a language model.
+- **Bringing Drama**: a method and toolkit for designing murder-mystery games with a language model.
 
 Every public demo uses invented data.
 

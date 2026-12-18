@@ -9,11 +9,11 @@ description: "What I'm working on in December 2026."
 
 ## Looking for
 
-An applied AI, AI operations or AI enablement role in Switzerland. Open to Portugal as well.
+An operations, improvement or applied AI role in Switzerland, with teams such as onboarding, people and operations. Open to Portugal as well.
 
 ## Building
 
-- **A portfolio of five projects.** Apolo, Promo Checker, Reader, EventFlow and Artefactum, each with code, tests and honest limits. It is [here](/portfolio/).
+- **A portfolio of five projects.** Apolo, Promo Checker, Reader, EventFlow and Bringing Drama, each with code, tests and honest limits. It is [here](/portfolio/).
 - **Apolo.** A decision guide that asks one question at a time. It is a pilot: in testing, not approved for general use, and I have not measured time saved, so I do not claim any.
 - **Cleaning my own work.** I rewrote the public versions of my projects so they run without keys, use invented data and say what they do not do. EventFlow is public again after I removed old secrets and its history.
 

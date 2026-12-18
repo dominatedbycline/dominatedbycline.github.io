@@ -1,5 +1,5 @@
 ---
-title: "Artefactum"
+title: "Bringing Drama"
 description: "A method and toolkit for designing murder-mystery games with a language model, without letting the model decide everything."
 date: 2026-12-18
 draft: false

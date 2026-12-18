@@ -23,7 +23,7 @@ pygmentsCodeFencesGuessSyntax = true
 [params]
   mode = "auto"  # color-mode: light, dark, toggle, or auto
   useCDN = false  # serve fonts/icons locally
-  subtitle = "Applied AI and customer operations: small, tested tools, and notes on how they are built"
+  subtitle = "Operations, improvement and applied AI: small, tested tools, and notes on how they are built"
   customCSS = ["css/custom.css", "css/code-copy.css", "css/reading-progress.css", "css/back-to-top.css", "css/print.css", "css/dark-mode-toggle.css"]
 
   # Math support (optional)
