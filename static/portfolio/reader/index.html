@@ -1,19 +1,19 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Reader · Maria Luís Martins</title>
-<meta name="description" content="Read a fixed list of fields from the case page and nothing else.">
+<meta name="description" content="All the details of a case, one click away, ready to copy.">
 <meta name="robots" content="noindex"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 10 10%27%3E%3Crect width=%2710%27 height=%2710%27 fill=%27%23e0a23c%27/%3E%3C/svg%3E"><meta name="theme-color" content="#030504">
 <link rel="stylesheet" href="/portfolio/portfolio.css"></head><body class="case">
 <header class="top"><a class="brand" href="/portfolio/">maria@applied-ai:~</a>
 <nav aria-label="Main"><a href="/portfolio/#work">Work</a><a href="/portfolio/#how">How I work</a><a href="/portfolio/#contact">Contact</a><a href="/">Blog</a></nav></header>
 <main>
-<section class="hero"><canvas id="rain" aria-hidden="true"></canvas><div class="wrap"><p class="term"><b><a href="/portfolio/#work" style="text-decoration:none">projects</a></b>/reader · Read-only side panel</p>
-<h1 class="name" aria-label="Reader" data-code="READER" data-cap="230" data-src="read(allow_list); if case_changed: ask(); clear_on_idle(); network = 0; test(13)"><span class="sr">Reader</span></h1><p class="lead">Read a fixed list of fields from the case page and nothing else.</p>
+<section class="hero"><canvas id="rain" aria-hidden="true"></canvas><div class="wrap"><p class="term"><b><a href="/portfolio/#work" style="text-decoration:none">projects</a></b>/reader · One-click case panel</p>
+<h1 class="name" aria-label="Reader" data-code="READER" data-cap="230" data-src="read(allow_list); if case_changed: ask(); clear_on_idle(); network = 0; test(13)"><span class="sr">Reader</span></h1><p class="lead">All the details of a case, one click away, ready to copy.</p>
 <p class="tags"><span class='tag n'>Customer Service</span><span class='tag n'>Technology</span><span class='tag n'>Security</span><span class='tag'>JavaScript</span><span class='tag'>Playwright</span><span class="tag st">Prototype</span></p>
 <p class="cta"><a class="btn" href="https://marialu1.github.io/reader-demo/">Open the live demo</a><a class="btn ghost" href="https://github.com/marialu1/reader-demo">Repository</a></p></div></section>
 
-<section><div class="wrap two"><div><p class="k">Problem</p><p class="text">Agents copy the same fields from a case page into emails and notes, again and again. A tool that reads the page can help, but it must not read more than it needs, and it must never mix two customers.</p></div>
-<div><p class="k">Idea</p><p class="text">A side panel that reads only an allow-listed set of fields, keeps them in memory, warns when a different case appears, and clears itself when idle.</p></div></div></section>
+<section><div class="wrap two"><div><p class="k">Problem</p><p class="text">The main pain point is getting every detail of a case out of the CRM in one go, ready to copy into emails and notes. A tool that reads the page can do that, but it must not read more than it needs, and it must never mix two customers.</p></div>
+<div><p class="k">Idea</p><p class="text">A side panel that reads a fixed list of fields from the case page in one click and puts them ready to copy. It keeps them in memory only, warns when a different case appears, and clears itself when idle.</p></div></div></section>
 
 <section class="green"><div class="wrap"><p class="k">How it flows</p><ol class="flow"><li><b>Case page</b><span>allow-listed origin only</span></li><li><b>Read</b><span>a fixed list of fields</span></li><li><b>Check</b><span>same case?</span></li><li><b>Panel</b><span>copy buttons, in memory</span></li><li><b>Clear</b><span>idle, new client, close</span></li></ol></div></section>
 

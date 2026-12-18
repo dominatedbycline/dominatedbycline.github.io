@@ -15,8 +15,8 @@ One question at a time, from a customer case to the right action, with the sourc
 ### Promo Checker: why didn't this code apply?
 Rules live in one JSON sheet. Python checks them, and one pure function explains the reason. [Code](https://github.com/marialu1/promo-checker-demo) · [Demo](https://marialu1.github.io/promo-checker-demo/)
 
-### Reader: a read-only side panel
-It reads a fixed list of fields from a case page and nothing else, and clears itself when idle. [Code](https://github.com/marialu1/reader-demo) · [Demo](https://marialu1.github.io/reader-demo/)
+### Reader: all the details of a case, in one click
+A side panel that gathers a fixed list of fields from a case page in one click, ready to copy. It reads nothing else, never mixes two cases, and clears itself when idle. [Code](https://github.com/marialu1/reader-demo) · [Demo](https://marialu1.github.io/reader-demo/)
 
 ### EventFlow: an assistant that proposes, a planner who approves
 An event-planning prototype where the model's output must fit a typed schema before anything is saved. [Read more](/projects/eventflow/) · [Code](https://github.com/marialu1/eventflow)

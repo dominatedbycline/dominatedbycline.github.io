@@ -23,9 +23,9 @@ I use Claude Code to write much of the code. I decide what the tool must do, rev
 
 The projects are in the [portfolio](/portfolio/). Each one has a repository, tests, and a list of what it does not do yet.
 
-- **Apolo**: a decision guide for customer-care agents. A pilot, not an approved tool.
+- **Apolo**: a decision guide for customer-care agents, built from knowledge scattered across many articles. A pilot, currently being evaluated for adoption.
 - **Promo Checker**: why a welcome code did not apply to an order.
-- **Reader**: a read-only side panel with an allow-list of fields.
+- **Reader**: all the details of a case in one click, ready to copy, with an allow-list of fields.
 - **EventFlow**: an event-planning prototype where an AI assistant proposes and the planner approves.
 - **Bringing Drama**: a method and toolkit for designing murder-mystery games with a language model.
 
