@@ -1,3 +1,8 @@
+---
+title: "Strategic Job Application Report"
+draft: true
+---
+
 # Strategic Job Application Report for Maria Lu
 
 ## AI Creative Technologist roles in Europe are exploding with 100-200%+ growth in job postings, and your unique interior design background combined with proven AI prototyping skills positions you perfectly for this emerging field—with remote opportunities from Lisbon paying €55,000-€85,000.

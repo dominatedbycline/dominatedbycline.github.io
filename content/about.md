@@ -8,7 +8,7 @@ draft: false
 <details open>
 <summary><h2>The Short Version</h2></summary>
 
-I'm Marilu — an interior designer who discovered AI and completely pivoted into creating interactive experiences, games, and event concepts using AI tools as creative collaborators.
+I'm Maria Luís Martins — an interior designer who discovered AI and completely pivoted into creating interactive experiences, games, and event concepts using AI tools as creative collaborators.
 
 I'm learning web development, building projects in public, and documenting the messy, chaotic, ADHD-fueled journey of figuring out what's possible when you combine creativity with AI.
 

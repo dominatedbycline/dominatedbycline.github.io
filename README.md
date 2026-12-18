@@ -67,4 +67,4 @@ Welcome to my corner of the internet! This is where I share what I'm building, l
 
 ---
 
-**© 2025 Maria Lu**
+**© 2026 Maria Luís Martins**

@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Strategic Job Search"
 description: "AI-powered career transition research: From Interior Designer to AI Creative Technologist"
 ---

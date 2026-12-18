@@ -2,7 +2,7 @@ baseURL = "https://dominatedbycline.github.io/"
 languageCode = "en-us"
 title = "Dominated by Cline"
 theme = "archie"
-copyright = "© Maria Lu"
+copyright = "© Maria Luís Martins"
 enableRobotsTXT = true
 
 # Code Highlighting
@@ -23,7 +23,7 @@ pygmentsCodeFencesGuessSyntax = true
 [params]
   mode = "auto"  # color-mode: light, dark, toggle, or auto
   useCDN = false  # serve fonts/icons locally
-  subtitle = "Building ridiculous projects with AI assistance (and documenting every weird decision)"
+  subtitle = "Applied AI and customer operations: small, tested tools, and notes on how they are built"
   customCSS = ["css/custom.css", "css/code-copy.css", "css/reading-progress.css", "css/back-to-top.css", "css/print.css", "css/dark-mode-toggle.css"]
 
   # Math support (optional)
@@ -34,8 +34,8 @@ pygmentsCodeFencesGuessSyntax = true
   rssLimit = 20
 
   # Author info for SEO
-  author = "Maria Lu"
-  description = "Building ridiculous projects with AI assistance"
+  author = "Maria Luís Martins"
+  description = "I build small, tested tools that turn messy operational knowledge into answers people can trust."
 
   # Custom JS
   customJS = ["js/code-copy.js", "js/reading-progress.js", "js/back-to-top.js", "js/keyboard-shortcuts.js", "js/dark-mode-toggle.js", "js/image-lightbox.js"]
