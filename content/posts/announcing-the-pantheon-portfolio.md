@@ -2,7 +2,7 @@
 title: "Building The Pantheon: A Portfolio with a Mythological Soul"
 description: "My old portfolio was a boring list. My new one is a 3D Greek temple with AI gods. Here's the story of why I'm building it, the tech that powers it, and the messy journey of turning a wild idea into reality."
 date: 2025-11-09
-draft: false
+draft: true
 tags: ["pantheon", "portfolio", "nextjs", "react", "threejs", "ai", "building-in-public", "web-development"]
 ---
 
