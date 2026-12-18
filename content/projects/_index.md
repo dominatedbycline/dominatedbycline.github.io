@@ -3,7 +3,7 @@ title: "Projects"
 description: "Five applied AI projects, each with code, tests and honest limits."
 ---
 
-Small tools that turn operational knowledge into answers people can trust. Every project has a repository, tests, and a list of what it does not do yet. Public demos use invented data.
+Tools that turn operational knowledge into answers people can trust. Every project has a repository, tests, and a list of what it does not do yet. Public demos use invented data.
 
 The full write-ups, with live demos, are in the [portfolio](/portfolio/).
 
