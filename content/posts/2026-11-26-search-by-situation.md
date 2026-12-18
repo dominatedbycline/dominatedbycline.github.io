@@ -2,7 +2,7 @@
 title: "Search by Situation: From 16% to 74% (and Why My First 100% Was a Lie)"
 description: "Agents don't type keywords, they type situations. My search found nothing for most of them. What I fixed, and how I measured it honestly."
 date: 2026-11-26
-draft: true
+draft: false
 tags: ["apolo", "project", "building-in-public", "search", "testing"]
 ---
 

@@ -2,7 +2,7 @@
 title: "My Sandbox Disappeared Mid-Task (and the Backup Was Already There)"
 description: "The container restarted and my working folder was gone. What saved me, and what I do differently now."
 date: 2026-11-26
-draft: true
+draft: false
 tags: ["apolo", "workflow", "building-in-public", "claude", "backups"]
 ---
 

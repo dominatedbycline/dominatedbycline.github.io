@@ -2,7 +2,7 @@
 title: "Apolo - A Decision Guide for Customer Support"
 description: "A guide that asks one question at a time until you reach the exact steps. Built with Claude. Engine, method and tools; the content stays private."
 date: 2026-11-26
-draft: true
+draft: false
 featured: false
 tags: ["project", "apolo", "customer-support", "ai-tools", "javascript", "python", "work-in-progress"]
 ---

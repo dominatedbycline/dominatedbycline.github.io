@@ -2,7 +2,7 @@
 title: "Ask Once: Teaching a Support Guide to Stop Repeating Itself"
 description: "I said my guide never repeated a question. I was measuring the wrong thing. The check that actually works, and what it cost."
 date: 2026-11-26
-draft: true
+draft: false
 tags: ["apolo", "project", "building-in-public", "testing", "claude"]
 ---
 

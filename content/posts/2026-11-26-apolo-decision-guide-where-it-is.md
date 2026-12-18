@@ -2,7 +2,7 @@
 title: "Apolo: I'm Building a Decision Guide for Customer Support (Here's Where It Is)"
 description: "A guide that asks one question at a time until you reach the exact steps. Built with Claude, tested the hard way. The honest status report."
 date: 2026-11-26
-draft: true
+draft: false
 tags: ["apolo", "project", "building-in-public", "claude", "customer-support", "work-in-progress"]
 ---
 
