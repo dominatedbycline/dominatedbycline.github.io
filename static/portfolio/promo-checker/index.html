@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Promo Checker · Maria Luís Martins</title><meta name="claude:search" content="Portfolio of an applied AI and customer operations specialist. Black, green and white terminal look with names drawn in code characters. Five projects with problem, method, checks and limits. Matrix, hacker, developer portfolio.">
+<meta name="description" content="Why didn&#x27;t this welcome code apply to this order?">
+<meta name="robots" content="noindex"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 10 10%27%3E%3Crect width=%2710%27 height=%2710%27 fill=%27%23e0a23c%27/%3E%3C/svg%3E"><meta name="theme-color" content="#030504">
+<link rel="stylesheet" href="/portfolio/portfolio.css"></head><body class="case">
+<header class="top"><a class="brand" href="/portfolio/">maria@applied-ai:~</a>
+<nav aria-label="Main"><a href="/portfolio/#work">Work</a><a href="/portfolio/#how">How I work</a><a href="/portfolio/#contact">Contact</a><a href="/">Blog</a></nav></header>
+<main>
+<section class="hero"><canvas id="rain" aria-hidden="true"></canvas><div class="wrap"><p class="term"><b><a href="/portfolio/#work" style="text-decoration:none">projects</a></b>/promo-checker · Diagnostic tool</p>
+<h1 class="name" aria-label="Promo Checker" data-code="PROMO CHECKER" data-cap="230" data-src="rules.json =&gt; validate(); diagnose(order) =&gt; reason, next_step, source; test(over_minimum)"></h1><p class="lead">Why didn&#x27;t this welcome code apply to this order?</p>
+<p class="tags"><span class='tag n'>Customer Service</span><span class='tag n'>Technology</span><span class='tag n'>Improvement</span><span class='tag'>JavaScript</span><span class='tag'>Python</span><span class='tag'>JSON rules</span><span class="tag st">Prototype</span></p>
+<p class="cta"><a class="btn" href="https://marialu1.github.io/promo-checker-demo/">Open the live demo</a><a class="btn ghost" href="https://github.com/marialu1/promo-checker-demo">Repository</a></p></div></section>
+
+<section><div class="wrap two"><div><p class="k">Problem</p><p class="text">Customers keep asking why a welcome code did not work. The answer depends on country, order history, channel, item, brand and price, with rules in several places. Checking by hand while the customer waits is slow and easy to get wrong.</p></div>
+<div><p class="k">Idea</p><p class="text">Ask the agent a few questions about the order, run every rule, and return the reason, a sentence to say to the customer, the next step and where the rule comes from. If several rules fail, report all of them.</p></div></div></section>
+
+<section class="green"><div class="wrap"><p class="k">How it flows</p><ol class="flow"><li><b>rules.json</b><span>one rules sheet</span></li><li><b>Python validates</b><span>contradictions never reach the page</span></li><li><b>Python builds</b><span>writes the sheet into the code</span></li><li><b>diagnose()</b><span>one pure function</span></li><li><b>Reasons</b><span>sentence, next step, source</span></li></ol></div></section>
+
+<section><div class="wrap two"><div><p class="k">How it works</p><ul class="list"><li>The rules live in one JSON sheet. Python checks it and writes it into the page, and the build fails if the two ever differ.</li><li>The checks catch real mistakes: a country both active and removed, a 15% code easier to get than the 10% one, an exclusion missing from the bigger discount.</li><li>The decision is one pure function, so every rule is testable without a screen.</li><li>&quot;Over the minimum&quot; means strictly over. Exactly at the minimum fails and one cent more passes, and a test says so.</li></ul></div>
+<div><p class="k">Decisions</p><ul class="list"><li>Data and code are separate, and a script keeps them in sync.</li><li>Every reason has its source, so the agent can show where the answer comes from.</li></ul></div></div></section>
+
+<section class="green"><div class="wrap"><p class="k">Checks</p><div class="proof"><div><b>25</b><span>tests: 17 on behaviour, 8 on the rules sheet</span></div><div><b>5</b><span>kinds of sheet mistake caught before they reach the page</span></div><div><b>1</b><span>source of truth for the rules</span></div><div><b>0</b><span>network requests</span></div></div></div></section>
+<section><div class="wrap"><p class="k">Try it</p><iframe class="demo" src="https://marialu1.github.io/promo-checker-demo/" title="Promo Checker demo" loading="lazy"></iframe><p class="small">Invented data. <a href="https://marialu1.github.io/promo-checker-demo/">Open it full screen</a>.</p></div></section>
+<section><div class="wrap"><p class="k">Screens</p><div class="shots"><img src="/portfolio/img/promo-checker-preview.png" alt="Screenshot of Promo Checker" loading="lazy"></div></div></section>
+<section><div class="wrap"><p class="k">Limits, said plainly</p><ul class="list lim"><li>The store, codes and rules are invented. It shows the pattern of a real rules sheet, not any real promotion.</li><li>The manager switch is an idea saved in the browser only. A real one needs shared storage and access control.</li></ul></div></section>
+<section class="next"><div class="wrap"><a href="/portfolio/reader/"><span class="k">Next</span><b>03 Reader</b><i>Read a fixed list of fields from the case page and nothing else.</i></a></div></section>
+</main><footer id="contact"><div class="wrap"><div>
+<p class="k">Contact</p><p class="big">Maria Luís Martins</p>
+<p><a href="mailto:marialuismartins01@gmail.com">marialuismartins01@gmail.com</a><br><a href="https://www.linkedin.com/in/marialuismartins">LinkedIn</a> · <a href="https://github.com/marialu1">GitHub</a> · <a href="/">Blog</a></p></div>
+<p class="small">Every demo uses invented data. Built with AI assistance (Claude Code) under my direction, and checked by me.</p></div></footer><script src="/portfolio/portfolio.js"></script></body></html>

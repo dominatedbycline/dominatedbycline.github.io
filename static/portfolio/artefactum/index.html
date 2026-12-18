@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Artefactum · Maria Luís Martins</title><meta name="claude:search" content="Portfolio of an applied AI and customer operations specialist. Black, green and white terminal look with names drawn in code characters. Five projects with problem, method, checks and limits. Matrix, hacker, developer portfolio.">
+<meta name="description" content="Designing murder-mystery games with an LLM, without letting the model decide everything.">
+<meta name="robots" content="noindex"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 10 10%27%3E%3Crect width=%2710%27 height=%2710%27 fill=%27%23e0a23c%27/%3E%3C/svg%3E"><meta name="theme-color" content="#030504">
+<link rel="stylesheet" href="/portfolio/portfolio.css"></head><body class="case">
+<header class="top"><a class="brand" href="/portfolio/">maria@applied-ai:~</a>
+<nav aria-label="Main"><a href="/portfolio/#work">Work</a><a href="/portfolio/#how">How I work</a><a href="/portfolio/#contact">Contact</a><a href="/">Blog</a></nav></header>
+<main>
+<section class="hero"><canvas id="rain" aria-hidden="true"></canvas><div class="wrap"><p class="term"><b><a href="/portfolio/#work" style="text-decoration:none">projects</a></b>/artefactum · Method and toolkit</p>
+<h1 class="name" aria-label="Artefactum" data-code="ARTEFACTUM" data-cap="230" data-src="gate(stage); refuse_if_out_of_order(); score(drama); note_required(needs_revision)"></h1><p class="lead">Designing murder-mystery games with an LLM, without letting the model decide everything.</p>
+<p class="tags"><span class='tag n'>Technology</span><span class='tag n'>Improvement</span><span class='tag'>Python</span><span class='tag'>NetworkX</span><span class='tag'>SciPy</span><span class='tag'>Pydantic</span><span class='tag'>pytest</span><span class="tag st">Method + toolkit</span></p>
+<p class="cta"><a class="btn ghost" href="https://github.com/marialu1/artefactum">Repository</a></p></div></section>
+
+<section><div class="wrap two"><div><p class="k">Problem</p><p class="text">Ask a model for a murder mystery and you get a plausible one: generic motives, characters who all know the same things, a plot that sags in the middle, and no way to tell why. A host also needs something they can trust before guests arrive.</p></div>
+<div><p class="k">Idea</p><p class="text">A person writes the skeleton. The model adds depth, not structure. The game is scored on six dramatic metrics, five of them deterministic, so the weakest part is named and rewritten. Stages pass in order through gates, and a person approves each one.</p></div></div></section>
+
+<section class="green"><div class="wrap"><p class="k">How it flows</p><ol class="flow"><li><b>World</b><span>setting, motive, tone</span></li><li><b>Structure</b><span>acts, arcs, timeline</span></li><li><b>Cast</b><span>characters</span></li><li><b>Gameplay</b><span>clues, objectives</span></li><li><b>Marketing</b><span>posts and assets</span></li><li><b>Final</b><span>the host decides</span></li></ol></div></section>
+
+<section><div class="wrap two"><div><p class="k">How it works</p><ul class="list"><li>Six metrics: relationship diversity, structure over three acts, information asymmetry, murderer centrality in the relationship graph, equity of objectives, and a motive classified by an LLM judge.</li><li>Gates are plain functions that list every reason a stage is incomplete.</li><li>The approval ledger refuses to decide a later stage while an earlier one is unresolved, and revisions need a note.</li><li>The model judge can be replaced by a fake one, so the tests run offline.</li></ul></div>
+<div><p class="k">Decisions</p><ul class="list"><li>Gates check completeness; people judge quality.</li><li>Say plainly what the metrics cannot know.</li></ul></div></div></section>
+
+<section class="green"><div class="wrap"><p class="k">Checks</p><div class="proof"><div><b>29</b><span>offline tests</span></div><div><b>6</b><span>metrics, 5 deterministic</span></div><div><b>6</b><span>ordered stages, 5 with gates</span></div><div><b>0</b><span>game content shipped, only an invented example</span></div></div></div></section>
+
+
+<section><div class="wrap"><p class="k">Limits, said plainly</p><ul class="list lim"><li>The metrics are proxies and their targets are design choices, not research findings. A high score does not make a game fun, and playtests with real people are the test that matters.</li><li>The enrichment pipeline, rendering scripts and approval web portal are not in this repository.</li></ul></div></section>
+<section class="next"><div class="wrap"><a href="/portfolio/apolo/"><span class="k">Next</span><b>01 Apolo</b><i>One question at a time, from a customer case to the right action.</i></a></div></section>
+</main><footer id="contact"><div class="wrap"><div>
+<p class="k">Contact</p><p class="big">Maria Luís Martins</p>
+<p><a href="mailto:marialuismartins01@gmail.com">marialuismartins01@gmail.com</a><br><a href="https://www.linkedin.com/in/marialuismartins">LinkedIn</a> · <a href="https://github.com/marialu1">GitHub</a> · <a href="/">Blog</a></p></div>
+<p class="small">Every demo uses invented data. Built with AI assistance (Claude Code) under my direction, and checked by me.</p></div></footer><script src="/portfolio/portfolio.js"></script></body></html>

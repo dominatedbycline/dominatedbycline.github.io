@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apolo · Maria Luís Martins</title><meta name="claude:search" content="Portfolio of an applied AI and customer operations specialist. Black, green and white terminal look with names drawn in code characters. Five projects with problem, method, checks and limits. Matrix, hacker, developer portfolio.">
+<meta name="description" content="One question at a time, from a customer case to the right action.">
+<meta name="robots" content="noindex"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 10 10%27%3E%3Crect width=%2710%27 height=%2710%27 fill=%27%23e0a23c%27/%3E%3C/svg%3E"><meta name="theme-color" content="#030504">
+<link rel="stylesheet" href="/portfolio/portfolio.css"></head><body class="case">
+<header class="top"><a class="brand" href="/portfolio/">maria@applied-ai:~</a>
+<nav aria-label="Main"><a href="/portfolio/#work">Work</a><a href="/portfolio/#how">How I work</a><a href="/portfolio/#contact">Contact</a><a href="/">Blog</a></nav></header>
+<main>
+<section class="hero"><canvas id="rain" aria-hidden="true"></canvas><div class="wrap"><p class="term"><b><a href="/portfolio/#work" style="text-decoration:none">projects</a></b>/apolo · Decision guide</p>
+<h1 class="name" aria-label="Apolo" data-code="APOLO" data-cap="230" data-src="def ask_once(card): assert card.source; build.fail_if_repeated(); return steps"></h1><p class="lead">One question at a time, from a customer case to the right action.</p>
+<p class="tags"><span class='tag n'>Customer Service</span><span class='tag n'>Improvement</span><span class='tag n'>Technology</span><span class='tag'>JavaScript</span><span class='tag'>Python</span><span class='tag'>Playwright</span><span class='tag'>JSON</span><span class='tag'>Mermaid</span><span class="tag st">Pilot</span></p>
+<p class="cta"><a class="btn" href="https://marialu1.github.io/apolo/demo/">Open the live demo</a><a class="btn ghost" href="https://github.com/marialu1/apolo">Repository</a></p></div></section>
+
+<section><div class="wrap two"><div><p class="k">Problem</p><p class="text">Policy articles are long, written as documents, and they change. In the middle of a case an agent needs the action, the owner, the steps and the words to say. Finding that in the article is often the slowest part.</p></div>
+<div><p class="k">Idea</p><p class="text">Turn each article into a short path of questions that ends in one answer card: what to do, who owns it, what to tell the customer, and which article and version it comes from. If there is no source, the card says so instead of guessing.</p></div></div></section>
+
+<section class="green"><div class="wrap"><p class="k">How it flows</p><ol class="flow"><li><b>Source articles</b><span>rewritten as steps</span></li><li><b>Spreadsheet</b><span>the source of truth</span></li><li><b>Validate</b><span>links, references, plain language, repeated questions</span></li><li><b>Build</b><span>one HTML file, no network</span></li><li><b>Walk it</b><span>random paths in a real browser</span></li><li><b>Person approves</b><span>before anything changes</span></li></ol></div></section>
+
+<section><div class="wrap two"><div><p class="k">How it works</p><ul class="list"><li>White cards ask a question. Black cards answer with one action and one owner.</li><li>Every answer carries its source (article id and version). A card without a source is marked, not hidden.</li><li>A rule used in many places is written once and inserted everywhere, so an update cannot leave a stale copy.</li><li>Linters check the language agents read: short sentences, action first, every acronym explained.</li><li>A second linter blocks the same question being asked twice in one path.</li></ul></div>
+<div><p class="k">Decisions</p><ul class="list"><li>Source first: no source, no card.</li><li>A person decides what enters the guide; the tool only checks.</li><li>Plain language is a test, not a style guide.</li></ul></div></div></section>
+
+<section class="green"><div class="wrap"><p class="k">Checks</p><div class="proof"><div><b>60</b><span>unit tests on the validators and linters</span></div><div><b>30</b><span>random walks through the guide in a browser, none broken</span></div><div><b>100%</b><span>of 7 test phrases find their card in the top result</span></div><div><b>0</b><span>network requests</span></div></div></div></section>
+<section><div class="wrap"><p class="k">Try it</p><iframe class="demo" src="https://marialu1.github.io/apolo/demo/" title="Apolo demo" loading="lazy"></iframe><p class="small">Invented data. <a href="https://marialu1.github.io/apolo/demo/">Open it full screen</a>.</p></div></section>
+<section><div class="wrap"><p class="k">Screens</p><div class="shots"><img src="/portfolio/img/apolo-demo-question.png" alt="Screenshot of Apolo" loading="lazy"><img src="/portfolio/img/apolo-demo-answer.png" alt="Screenshot of Apolo" loading="lazy"></div></div></section>
+<section><div class="wrap"><p class="k">Limits, said plainly</p><ul class="list lim"><li>The public demo has 14 invented cards. It shows the method, not a real guide.</li><li>The working version I built is private: 164 cards in 9 themes. It is a prototype and pilot, not an approved or adopted tool.</li><li>Time saved has not been measured, so I do not claim any.</li></ul></div></section>
+<section class="next"><div class="wrap"><a href="/portfolio/promo-checker/"><span class="k">Next</span><b>02 Promo Checker</b><i>Why didn&#x27;t this welcome code apply to this order?</i></a></div></section>
+</main><footer id="contact"><div class="wrap"><div>
+<p class="k">Contact</p><p class="big">Maria Luís Martins</p>
+<p><a href="mailto:marialuismartins01@gmail.com">marialuismartins01@gmail.com</a><br><a href="https://www.linkedin.com/in/marialuismartins">LinkedIn</a> · <a href="https://github.com/marialu1">GitHub</a> · <a href="/">Blog</a></p></div>
+<p class="small">Every demo uses invented data. Built with AI assistance (Claude Code) under my direction, and checked by me.</p></div></footer><script src="/portfolio/portfolio.js"></script></body></html>
