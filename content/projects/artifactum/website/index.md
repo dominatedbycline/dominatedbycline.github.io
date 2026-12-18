@@ -269,7 +269,7 @@ Generated 50+ blood splatters. Used maybe 15. The curation takes longer than the
 
 ## Links
 
-- **Repository:** [github.com/marialu1/artefactum_games](https://github.com/marialu1/artefactum_games) (site/ folder)
+- **Repository:** [github.com/marialu1/bringing-drama_games](https://github.com/marialu1/bringing-drama_games) (site/ folder)
 - **Live preview:** Coming soon
 
 ---

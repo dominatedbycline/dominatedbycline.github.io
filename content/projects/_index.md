@@ -22,7 +22,7 @@ It reads a fixed list of fields from a case page and nothing else, and clears it
 An event-planning prototype where the model's output must fit a typed schema before anything is saved. [Read more](/projects/eventflow/) · [Code](https://github.com/marialu1/eventflow)
 
 ### Bringing Drama: designing murder-mystery games with an LLM
-A method and toolkit: a person writes the skeleton, the model adds depth, and gates check each stage. [Read more](/projects/mystery-game-generator/) · [Code](https://github.com/marialu1/artefactum)
+A method and toolkit: a person writes the skeleton, the model adds depth, and gates check each stage. [Read more](/projects/mystery-game-generator/) · [Code](https://github.com/marialu1/bringing-drama)
 
 ## Games
 

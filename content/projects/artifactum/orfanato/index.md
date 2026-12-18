@@ -144,7 +144,7 @@ The game now follows a **LucasArts-inspired puzzle dependency methodology**—ea
 - Helena testimony (MIGUEL cipher)
 
 **Technical:**
-- GitHub repo: [artefactum_games](https://github.com/marialu1/artefactum_games)
+- GitHub repo: [artefactum_games](https://github.com/marialu1/bringing-drama_games)
 - Real Sintra facts integrated (1982 flying stones phenomenon)
 - Typst templates for authentic document production
 
@@ -244,15 +244,15 @@ Total: ~€15
 
 ## Links
 
-- **Repository:** [github.com/marialu1/artefactum_games](https://github.com/marialu1/artefactum_games)
+- **Repository:** [github.com/marialu1/bringing-drama_games](https://github.com/marialu1/bringing-drama_games)
 - **Key Documents:**
-  - [ESTRUTURA_5_ACTOS.md](https://github.com/marialu1/artefactum_games/blob/main/orfanato/docs/ESTRUTURA_5_ACTOS.md) - Game blueprint (START HERE)
-  - [VERSÃO_CANÓNICA.md](https://github.com/marialu1/artefactum_games/blob/main/orfanato/docs/VERSAO_CANONICA.md) - Single source of truth
-  - [GDD](https://github.com/marialu1/artefactum_games/blob/main/orfanato/docs/GDD.md) - Game Design Document
+  - [ESTRUTURA_5_ACTOS.md](https://github.com/marialu1/bringing-drama_games/blob/main/orfanato/docs/ESTRUTURA_5_ACTOS.md) - Game blueprint (START HERE)
+  - [VERSÃO_CANÓNICA.md](https://github.com/marialu1/bringing-drama_games/blob/main/orfanato/docs/VERSAO_CANONICA.md) - Single source of truth
+  - [GDD](https://github.com/marialu1/bringing-drama_games/blob/main/orfanato/docs/GDD.md) - Game Design Document
 - **Technical Docs:**
-  - [Physical-Digital Connection Options](https://github.com/marialu1/artefactum_games/blob/main/orfanato/docs/PHYSICAL_DIGITAL_CONNECTION.md)
-  - [Electronic Locks Guide](https://github.com/marialu1/artefactum_games/blob/main/orfanato/docs/TECHNICAL_ELECTRONIC_LOCKS.md)
-  - [Budget & Open Source Options](https://github.com/marialu1/artefactum_games/blob/main/orfanato/docs/BUDGET_OPENSOURCE_OPTIONS.md)
+  - [Physical-Digital Connection Options](https://github.com/marialu1/bringing-drama_games/blob/main/orfanato/docs/PHYSICAL_DIGITAL_CONNECTION.md)
+  - [Electronic Locks Guide](https://github.com/marialu1/bringing-drama_games/blob/main/orfanato/docs/TECHNICAL_ELECTRONIC_LOCKS.md)
+  - [Budget & Open Source Options](https://github.com/marialu1/bringing-drama_games/blob/main/orfanato/docs/BUDGET_OPENSOURCE_OPTIONS.md)
 
 ---
 
